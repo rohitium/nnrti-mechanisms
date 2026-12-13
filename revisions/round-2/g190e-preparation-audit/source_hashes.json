@@ -1,0 +1,62 @@
+[
+  {
+    "path": "results/md_runs/apo/g190e/rep_01/assets/g190e_apo_md_rep01_start.pdb",
+    "bytes": 16275291,
+    "sha256": "6a5836ec4419e5ac97856d9e84ecd1e367ed728a8d4ec8e9276c4dc0b01f93e1"
+  },
+  {
+    "path": "results/md_runs/apo/g190e/rep_01/assets/g190e_apo_md_rep01_system.xml",
+    "bytes": 53856841,
+    "sha256": "c728d1a01c7f5e9648e8f8700e820511402c3f54a5e6305d913b415cd4f296de"
+  },
+  {
+    "path": "results/md_runs/apo/g190e/rep_02/assets/g190e_apo_md_rep02_start.pdb",
+    "bytes": 16151685,
+    "sha256": "fede2ebc4430933c0813ae783a246a45e3d457a2261f1386104a05e87aabf009"
+  },
+  {
+    "path": "results/md_runs/apo/g190e/rep_02/assets/g190e_apo_md_rep02_system.xml",
+    "bytes": 53556931,
+    "sha256": "ad6289c414ec3987c8bf282e4e1595fa8c2368eec04d928f03ff7e3f5bf7f173"
+  },
+  {
+    "path": "results/md_runs/apo/g190e/rep_03/assets/g190e_apo_md_rep03_start.pdb",
+    "bytes": 16137591,
+    "sha256": "19617018deabff27be5e56be785ba94781fc44e62d4a4b3183492a43c05b43b0"
+  },
+  {
+    "path": "results/md_runs/apo/g190e/rep_03/assets/g190e_apo_md_rep03_system.xml",
+    "bytes": 53522711,
+    "sha256": "9c1b096dc63167bc924363f5dae36eb21f50b0ce57b245de6a3f066b7d7e54b7"
+  },
+  {
+    "path": "data/structures/4NCG.cif",
+    "bytes": 837631,
+    "sha256": "42c59d9125c1c031a6cc1b2aeb4c889d2159dba07f31352d10876f3823126dc1"
+  },
+  {
+    "path": "src/nnrti/md/openmm/structure.py",
+    "bytes": 5898,
+    "sha256": "7b76dcb52b2e8062bc7a4b705b44a7dcd5f1dd12a3e0e640cb6b9ab4a4149c44"
+  },
+  {
+    "path": "src/nnrti/md/openmm/md_protocol.py",
+    "bytes": 21902,
+    "sha256": "396e580e8773842e1b4c9a6b6e889acc3382c5a2cb9d5ae85b436416f1a6cc86"
+  },
+  {
+    "path": "results/md_runs/G190E/rep_01/G190E_minimized_rep01.pdb",
+    "bytes": 1301937,
+    "sha256": "bf36688bc4e9e65b7c9e30c259ef98377b8d1b718c74a46fcd63d89bc2ef05ce"
+  },
+  {
+    "path": "results/md_runs/G190E/rep_02/G190E_minimized_rep02.pdb",
+    "bytes": 1301937,
+    "sha256": "e236b5f9117f4ddc6a26113dbb07ffaf31275c6d376ceb86d71753985a875daf"
+  },
+  {
+    "path": "results/md_runs/G190E/rep_03/G190E_minimized_rep03.pdb",
+    "bytes": 1301937,
+    "sha256": "8f1467a60d153f4055cb3e5a2b0b5692cc142970fb786d0d65706c318b4b91f0"
+  }
+]

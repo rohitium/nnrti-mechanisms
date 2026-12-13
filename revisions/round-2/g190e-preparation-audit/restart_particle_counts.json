@@ -1,0 +1,13 @@
+[
+  {
+    "replicate": 2,
+    "restart_state_positions": 199400,
+    "state_attributes": {
+      "openmmVersion": "8.1.1",
+      "stepCount": "45895000",
+      "time": "91789.99992227108",
+      "type": "State",
+      "version": "1"
+    }
+  }
+]

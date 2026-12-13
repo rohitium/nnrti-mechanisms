@@ -1,0 +1,296 @@
+[
+  {
+    "replicate": 1,
+    "chain": 0,
+    "source_before": "LYS65",
+    "source_after": "THR69",
+    "missing_author_residue_ids": [
+      66,
+      67,
+      68
+    ],
+    "source_C_N_distance_A": 3.972350185973033,
+    "prepared_before": "LYS65",
+    "prepared_after": "THR66",
+    "prepared_C_N_distance_A": 1.3373780318219657,
+    "prepared_harmonic_bond": {
+      "d": ".1335",
+      "k": "410031.99999999994",
+      "p1": "1035",
+      "p2": "1053"
+    }
+  },
+  {
+    "replicate": 1,
+    "chain": 1,
+    "source_before": "LYS65",
+    "source_after": "SER68",
+    "missing_author_residue_ids": [
+      66,
+      67
+    ],
+    "source_C_N_distance_A": 5.2062824548808315,
+    "prepared_before": "LYS60",
+    "prepared_after": "SER61",
+    "prepared_C_N_distance_A": 1.3314912692165892,
+    "prepared_harmonic_bond": {
+      "d": ".1335",
+      "k": "410031.99999999994",
+      "p1": "10024",
+      "p2": "10042"
+    }
+  },
+  {
+    "replicate": 1,
+    "chain": 1,
+    "source_before": "THR215",
+    "source_after": "TYR232",
+    "missing_author_residue_ids": [
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231
+    ],
+    "source_C_N_distance_A": 13.513707152369403,
+    "prepared_before": "THR208",
+    "prepared_after": "TYR209",
+    "prepared_C_N_distance_A": 1.3478408659778804,
+    "prepared_harmonic_bond": {
+      "d": ".1335",
+      "k": "410031.99999999994",
+      "p1": "12486",
+      "p2": "12496"
+    }
+  },
+  {
+    "replicate": 1,
+    "chain": 1,
+    "source_before": "ARG356",
+    "source_after": "THR362",
+    "missing_author_residue_ids": [
+      357,
+      358,
+      359,
+      360,
+      361
+    ],
+    "source_C_N_distance_A": 8.328930363498069,
+    "prepared_before": "ARG333",
+    "prepared_after": "THR334",
+    "prepared_C_N_distance_A": 1.3406643875332804,
+    "prepared_harmonic_bond": {
+      "d": ".1335",
+      "k": "410031.99999999994",
+      "p1": "14549",
+      "p2": "14569"
+    }
+  },
+  {
+    "replicate": 2,
+    "chain": 0,
+    "source_before": "LYS65",
+    "source_after": "THR69",
+    "missing_author_residue_ids": [
+      66,
+      67,
+      68
+    ],
+    "source_C_N_distance_A": 3.972350185973033,
+    "prepared_before": "LYS65",
+    "prepared_after": "THR66",
+    "prepared_C_N_distance_A": 1.336713133024436,
+    "prepared_harmonic_bond": {
+      "d": ".1335",
+      "k": "410031.99999999994",
+      "p1": "1035",
+      "p2": "1053"
+    }
+  },
+  {
+    "replicate": 2,
+    "chain": 1,
+    "source_before": "LYS65",
+    "source_after": "SER68",
+    "missing_author_residue_ids": [
+      66,
+      67
+    ],
+    "source_C_N_distance_A": 5.2062824548808315,
+    "prepared_before": "LYS60",
+    "prepared_after": "SER61",
+    "prepared_C_N_distance_A": 1.3323070216732997,
+    "prepared_harmonic_bond": {
+      "d": ".1335",
+      "k": "410031.99999999994",
+      "p1": "10024",
+      "p2": "10042"
+    }
+  },
+  {
+    "replicate": 2,
+    "chain": 1,
+    "source_before": "THR215",
+    "source_after": "TYR232",
+    "missing_author_residue_ids": [
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231
+    ],
+    "source_C_N_distance_A": 13.513707152369403,
+    "prepared_before": "THR208",
+    "prepared_after": "TYR209",
+    "prepared_C_N_distance_A": 1.3516674886968234,
+    "prepared_harmonic_bond": {
+      "d": ".1335",
+      "k": "410031.99999999994",
+      "p1": "12486",
+      "p2": "12496"
+    }
+  },
+  {
+    "replicate": 2,
+    "chain": 1,
+    "source_before": "ARG356",
+    "source_after": "THR362",
+    "missing_author_residue_ids": [
+      357,
+      358,
+      359,
+      360,
+      361
+    ],
+    "source_C_N_distance_A": 8.328930363498069,
+    "prepared_before": "ARG333",
+    "prepared_after": "THR334",
+    "prepared_C_N_distance_A": 1.3404573846266081,
+    "prepared_harmonic_bond": {
+      "d": ".1335",
+      "k": "410031.99999999994",
+      "p1": "14549",
+      "p2": "14569"
+    }
+  },
+  {
+    "replicate": 3,
+    "chain": 0,
+    "source_before": "LYS65",
+    "source_after": "THR69",
+    "missing_author_residue_ids": [
+      66,
+      67,
+      68
+    ],
+    "source_C_N_distance_A": 3.972350185973033,
+    "prepared_before": "LYS65",
+    "prepared_after": "THR66",
+    "prepared_C_N_distance_A": 1.3340708376994108,
+    "prepared_harmonic_bond": {
+      "d": ".1335",
+      "k": "410031.99999999994",
+      "p1": "1035",
+      "p2": "1053"
+    }
+  },
+  {
+    "replicate": 3,
+    "chain": 1,
+    "source_before": "LYS65",
+    "source_after": "SER68",
+    "missing_author_residue_ids": [
+      66,
+      67
+    ],
+    "source_C_N_distance_A": 5.2062824548808315,
+    "prepared_before": "LYS60",
+    "prepared_after": "SER61",
+    "prepared_C_N_distance_A": 1.3388883448592717,
+    "prepared_harmonic_bond": {
+      "d": ".1335",
+      "k": "410031.99999999994",
+      "p1": "10024",
+      "p2": "10042"
+    }
+  },
+  {
+    "replicate": 3,
+    "chain": 1,
+    "source_before": "THR215",
+    "source_after": "TYR232",
+    "missing_author_residue_ids": [
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231
+    ],
+    "source_C_N_distance_A": 13.513707152369403,
+    "prepared_before": "THR208",
+    "prepared_after": "TYR209",
+    "prepared_C_N_distance_A": 1.3453735540733713,
+    "prepared_harmonic_bond": {
+      "d": ".1335",
+      "k": "410031.99999999994",
+      "p1": "12486",
+      "p2": "12496"
+    }
+  },
+  {
+    "replicate": 3,
+    "chain": 1,
+    "source_before": "ARG356",
+    "source_after": "THR362",
+    "missing_author_residue_ids": [
+      357,
+      358,
+      359,
+      360,
+      361
+    ],
+    "source_C_N_distance_A": 8.328930363498069,
+    "prepared_before": "ARG333",
+    "prepared_after": "THR334",
+    "prepared_C_N_distance_A": 1.3416951963840373,
+    "prepared_harmonic_bond": {
+      "d": ".1335",
+      "k": "410031.99999999994",
+      "p1": "14549",
+      "p2": "14569"
+    }
+  }
+]

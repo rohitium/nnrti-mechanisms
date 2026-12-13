@@ -15,6 +15,13 @@ milder interface rearrangement in K103N+P225H apo replicate 3.
 
 ## G190E apo replicate 2 investigation
 
+`g190e-preparation-audit/` compares all three prepared G190E apo systems and
+starting structures. It finds no obvious replicate-2-specific setup anomaly,
+but identifies four direct peptide connections across unresolved crystal
+segments in all three systems. See its README for explicit bond evidence and
+the distinction between shared preparation concerns and an established cause
+of the replicate-2 disruption.
+
 `g190e-event-audit/` contains a preliminary coordinate audit prompted by
 Reviewer 1's question about the excluded unliganded frames:
 

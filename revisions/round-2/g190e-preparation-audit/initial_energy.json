@@ -1,0 +1,65 @@
+[
+  {
+    "replicate": 1,
+    "openmm_version": "8.5.2",
+    "platform": "CPU",
+    "threads": 2,
+    "n_particles": 200926,
+    "total_potential_kJ_mol": -3229968.227947436,
+    "potential_per_particle_kJ_mol": -16.075411982259318,
+    "per_force_kJ_mol": {
+      "HarmonicBondForce": 2239.274826195763,
+      "PeriodicTorsionForce": 48198.3063142595,
+      "NonbondedForce": -3289582.520418335,
+      "CMMotionRemover": 0.0,
+      "HarmonicAngleForce": 9176.711330443984
+    },
+    "protein_rms_force_kJ_mol_nm": 170.21635186405223,
+    "protein_max_force_kJ_mol_nm": 1766.1081831767463,
+    "protein_max_force_atom_index": 8171,
+    "all_atoms_max_force_kJ_mol_nm": 2744.7323801238504,
+    "finite_energy_and_forces": true
+  },
+  {
+    "replicate": 2,
+    "openmm_version": "8.5.2",
+    "platform": "CPU",
+    "threads": 2,
+    "n_particles": 199400,
+    "total_potential_kJ_mol": -3211157.9267971837,
+    "potential_per_particle_kJ_mol": -16.104101939805336,
+    "per_force_kJ_mol": {
+      "HarmonicBondForce": 2208.5578840174303,
+      "PeriodicTorsionForce": 48117.394208617596,
+      "NonbondedForce": -3270737.1470264094,
+      "CMMotionRemover": 0.0,
+      "HarmonicAngleForce": 9253.268136590592
+    },
+    "protein_rms_force_kJ_mol_nm": 168.51580980841842,
+    "protein_max_force_kJ_mol_nm": 1769.5058074900426,
+    "protein_max_force_atom_index": 8171,
+    "all_atoms_max_force_kJ_mol_nm": 2580.980331415249,
+    "finite_energy_and_forces": true
+  },
+  {
+    "replicate": 3,
+    "openmm_version": "8.5.2",
+    "platform": "CPU",
+    "threads": 2,
+    "n_particles": 199226,
+    "total_potential_kJ_mol": -3204429.2195314076,
+    "potential_per_particle_kJ_mol": -16.08439269739596,
+    "per_force_kJ_mol": {
+      "HarmonicBondForce": 2305.9889846771207,
+      "PeriodicTorsionForce": 48102.38917978153,
+      "NonbondedForce": -3264755.2610139563,
+      "CMMotionRemover": 0.0,
+      "HarmonicAngleForce": 9917.663318089935
+    },
+    "protein_rms_force_kJ_mol_nm": 192.2583758451214,
+    "protein_max_force_kJ_mol_nm": 3043.6530159650497,
+    "protein_max_force_atom_index": 5635,
+    "all_atoms_max_force_kJ_mol_nm": 3043.6530159650497,
+    "finite_energy_and_forces": true
+  }
+]

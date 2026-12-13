@@ -1,0 +1,470 @@
+[
+  {
+    "replicate": 1,
+    "total_atoms": 200926,
+    "protein_atoms": 15761,
+    "protein_residues": 955,
+    "water_molecules": 61609,
+    "ions": {
+      "Na": 167,
+      "Cl": 171
+    },
+    "other_residue_names": {
+      "NA": 167,
+      "CL": 171
+    },
+    "total_charge_e": 9.50350909079134e-14,
+    "protein_charge_e": 4.000000000000085,
+    "glu190_name": "GLU",
+    "glu190_charge_e": -0.9999999999999999,
+    "glu190_atoms": [
+      "N",
+      "H",
+      "CA",
+      "HA",
+      "C",
+      "O",
+      "CB",
+      "HB2",
+      "HB3",
+      "CG",
+      "HG2",
+      "HG3",
+      "CD",
+      "OE1",
+      "OE2"
+    ],
+    "box_vectors_nm": [
+      [
+        12.793053582512039,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        12.793053582512039,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        12.793053582512039
+      ]
+    ],
+    "box_volume_nm3": 2093.7395494454254,
+    "pdb_box_vectors_nm": [
+      [
+        12.793100357055664,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        12.793100357055664,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        12.793100357055664
+      ]
+    ],
+    "system_particle_count": 200926,
+    "constraints": 192749,
+    "protein_constraint_count": 7922,
+    "force_settings": [
+      {
+        "forceGroup": "0",
+        "name": "HarmonicBondForce",
+        "type": "HarmonicBondForce",
+        "usesPeriodic": "0",
+        "version": "2"
+      },
+      {
+        "forceGroup": "0",
+        "name": "PeriodicTorsionForce",
+        "type": "PeriodicTorsionForce",
+        "usesPeriodic": "0",
+        "version": "2"
+      },
+      {
+        "alpha": "0",
+        "cutoff": "1",
+        "dispersionCorrection": "1",
+        "ewaldTolerance": ".0005",
+        "exceptionsUsePeriodic": "0",
+        "forceGroup": "0",
+        "includeDirectSpace": "1",
+        "ljAlpha": "0",
+        "ljnx": "0",
+        "ljny": "0",
+        "ljnz": "0",
+        "method": "4",
+        "name": "NonbondedForce",
+        "nx": "0",
+        "ny": "0",
+        "nz": "0",
+        "recipForceGroup": "-1",
+        "rfDielectric": "78.3",
+        "switchingDistance": "-1",
+        "type": "NonbondedForce",
+        "useSwitchingFunction": "0",
+        "version": "4"
+      },
+      {
+        "forceGroup": "0",
+        "frequency": "1",
+        "name": "CMMotionRemover",
+        "type": "CMMotionRemover",
+        "version": "1"
+      },
+      {
+        "forceGroup": "0",
+        "name": "HarmonicAngleForce",
+        "type": "HarmonicAngleForce",
+        "usesPeriodic": "0",
+        "version": "2"
+      }
+    ],
+    "force_entry_counts": {
+      "HarmonicBondForce/Bonds": 8051,
+      "PeriodicTorsionForce/Torsions": 55023,
+      "NonbondedForce/GlobalParameters": 0,
+      "NonbondedForce/ParticleOffsets": 0,
+      "NonbondedForce/ExceptionOffsets": 0,
+      "NonbondedForce/Particles": 200926,
+      "NonbondedForce/Exceptions": 272009,
+      "HarmonicAngleForce/Angles": 29108
+    },
+    "serialized_openmm_version": "8.4",
+    "virtual_sites": 0,
+    "protein_signature_hashes": {
+      "atom_labels": "4cafedec261f63d6116e6adb0eef3c5e651e02252ffd5302d01d55a1e896c95f",
+      "topology_bonds": "071089d0f927039f35fffe4d5bdc08438a8512f4a26587a17b7d89c54a28259e",
+      "protein_masses": "04b7a45d79a0495160906a16d63e5898cc9fb3b1f2b53921df56c0d14a1787fd",
+      "protein_constraints": "acd929e7d8c5f34fd7172f6c14a3c91b1cd58ebac333bad23e5787bee816f102",
+      "HarmonicBondForce_settings": "908ebd18897698c2da677bae88b477e971f78a4bc36765448733c00ad952bef9",
+      "HarmonicBondForce/Bonds": "84e54b549aea147ff13015c54f3df7f2e18860e21544920abf200c5bd86ef406",
+      "PeriodicTorsionForce_settings": "dfa5caf8cdbfd86d39b6a02163560d9e62201033ca465ff03f4641d2f76abe81",
+      "PeriodicTorsionForce/Torsions": "37ff4ec0643651917f6ddca661493f9f3a09b2a416d1570a6f06a3c5e5b978d8",
+      "NonbondedForce_settings": "c58884608f31955c57c4a249d3a0f861668610f99412b3fc62fdb746593b2eae",
+      "protein_nonbonded": "ad009e471bccea879ec762d80e7ca736f371d404bfb99f67df4efc2373f54ac6",
+      "NonbondedForce/Exceptions": "10183ecbd652f81fcfb90a12ddf66f598d741761dba9950733ba6c5c247ff878",
+      "CMMotionRemover_settings": "50dd8e1d2b6204b0317908d4f9e120f433e6369060eb4650c38bdec43f0435db",
+      "HarmonicAngleForce_settings": "e60fe1a0e6029b4e39c3d54c2bd46ec22ef449968ac8f4d17e2967291e83d708",
+      "HarmonicAngleForce/Angles": "4ffdac049ae6b39686b56b86d759e23cafe5c754e195507272fbb72f73760c35"
+    }
+  },
+  {
+    "replicate": 2,
+    "total_atoms": 199400,
+    "protein_atoms": 15761,
+    "protein_residues": 955,
+    "water_molecules": 61101,
+    "ions": {
+      "Na": 166,
+      "Cl": 170
+    },
+    "other_residue_names": {
+      "NA": 166,
+      "CL": 170
+    },
+    "total_charge_e": 8.659739592076221e-14,
+    "protein_charge_e": 4.000000000000085,
+    "glu190_name": "GLU",
+    "glu190_charge_e": -0.9999999999999999,
+    "glu190_atoms": [
+      "N",
+      "H",
+      "CA",
+      "HA",
+      "C",
+      "O",
+      "CB",
+      "HB2",
+      "HB3",
+      "CG",
+      "HG2",
+      "HG3",
+      "CD",
+      "OE1",
+      "OE2"
+    ],
+    "box_vectors_nm": [
+      [
+        12.772029710292104,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        12.772029710292104,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        12.772029710292104
+      ]
+    ],
+    "box_volume_nm3": 2083.434063065462,
+    "pdb_box_vectors_nm": [
+      [
+        12.772000312805176,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        12.772000312805176,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        12.772000312805176
+      ]
+    ],
+    "system_particle_count": 199400,
+    "constraints": 191225,
+    "protein_constraint_count": 7922,
+    "force_settings": [
+      {
+        "forceGroup": "0",
+        "name": "HarmonicBondForce",
+        "type": "HarmonicBondForce",
+        "usesPeriodic": "0",
+        "version": "2"
+      },
+      {
+        "forceGroup": "0",
+        "name": "PeriodicTorsionForce",
+        "type": "PeriodicTorsionForce",
+        "usesPeriodic": "0",
+        "version": "2"
+      },
+      {
+        "alpha": "0",
+        "cutoff": "1",
+        "dispersionCorrection": "1",
+        "ewaldTolerance": ".0005",
+        "exceptionsUsePeriodic": "0",
+        "forceGroup": "0",
+        "includeDirectSpace": "1",
+        "ljAlpha": "0",
+        "ljnx": "0",
+        "ljny": "0",
+        "ljnz": "0",
+        "method": "4",
+        "name": "NonbondedForce",
+        "nx": "0",
+        "ny": "0",
+        "nz": "0",
+        "recipForceGroup": "-1",
+        "rfDielectric": "78.3",
+        "switchingDistance": "-1",
+        "type": "NonbondedForce",
+        "useSwitchingFunction": "0",
+        "version": "4"
+      },
+      {
+        "forceGroup": "0",
+        "frequency": "1",
+        "name": "CMMotionRemover",
+        "type": "CMMotionRemover",
+        "version": "1"
+      },
+      {
+        "forceGroup": "0",
+        "name": "HarmonicAngleForce",
+        "type": "HarmonicAngleForce",
+        "usesPeriodic": "0",
+        "version": "2"
+      }
+    ],
+    "force_entry_counts": {
+      "HarmonicBondForce/Bonds": 8051,
+      "PeriodicTorsionForce/Torsions": 55023,
+      "NonbondedForce/GlobalParameters": 0,
+      "NonbondedForce/ParticleOffsets": 0,
+      "NonbondedForce/ExceptionOffsets": 0,
+      "NonbondedForce/Particles": 199400,
+      "NonbondedForce/Exceptions": 270485,
+      "HarmonicAngleForce/Angles": 29108
+    },
+    "serialized_openmm_version": "8.4",
+    "virtual_sites": 0,
+    "protein_signature_hashes": {
+      "atom_labels": "4cafedec261f63d6116e6adb0eef3c5e651e02252ffd5302d01d55a1e896c95f",
+      "topology_bonds": "071089d0f927039f35fffe4d5bdc08438a8512f4a26587a17b7d89c54a28259e",
+      "protein_masses": "04b7a45d79a0495160906a16d63e5898cc9fb3b1f2b53921df56c0d14a1787fd",
+      "protein_constraints": "acd929e7d8c5f34fd7172f6c14a3c91b1cd58ebac333bad23e5787bee816f102",
+      "HarmonicBondForce_settings": "908ebd18897698c2da677bae88b477e971f78a4bc36765448733c00ad952bef9",
+      "HarmonicBondForce/Bonds": "84e54b549aea147ff13015c54f3df7f2e18860e21544920abf200c5bd86ef406",
+      "PeriodicTorsionForce_settings": "dfa5caf8cdbfd86d39b6a02163560d9e62201033ca465ff03f4641d2f76abe81",
+      "PeriodicTorsionForce/Torsions": "37ff4ec0643651917f6ddca661493f9f3a09b2a416d1570a6f06a3c5e5b978d8",
+      "NonbondedForce_settings": "c58884608f31955c57c4a249d3a0f861668610f99412b3fc62fdb746593b2eae",
+      "protein_nonbonded": "ad009e471bccea879ec762d80e7ca736f371d404bfb99f67df4efc2373f54ac6",
+      "NonbondedForce/Exceptions": "10183ecbd652f81fcfb90a12ddf66f598d741761dba9950733ba6c5c247ff878",
+      "CMMotionRemover_settings": "50dd8e1d2b6204b0317908d4f9e120f433e6369060eb4650c38bdec43f0435db",
+      "HarmonicAngleForce_settings": "e60fe1a0e6029b4e39c3d54c2bd46ec22ef449968ac8f4d17e2967291e83d708",
+      "HarmonicAngleForce/Angles": "4ffdac049ae6b39686b56b86d759e23cafe5c754e195507272fbb72f73760c35"
+    }
+  },
+  {
+    "replicate": 3,
+    "total_atoms": 199226,
+    "protein_atoms": 15761,
+    "protein_residues": 955,
+    "water_molecules": 61043,
+    "ions": {
+      "Na": 166,
+      "Cl": 170
+    },
+    "other_residue_names": {
+      "NA": 166,
+      "CL": 170
+    },
+    "total_charge_e": 8.526512829121202e-14,
+    "protein_charge_e": 4.000000000000085,
+    "glu190_name": "GLU",
+    "glu190_charge_e": -0.9999999999999999,
+    "glu190_atoms": [
+      "N",
+      "H",
+      "CA",
+      "HA",
+      "C",
+      "O",
+      "CB",
+      "HB2",
+      "HB3",
+      "CG",
+      "HG2",
+      "HG3",
+      "CD",
+      "OE1",
+      "OE2"
+    ],
+    "box_vectors_nm": [
+      [
+        12.768410727876557,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        12.768410727876557,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        12.768410727876557
+      ]
+    ],
+    "box_volume_nm3": 2081.6635281166673,
+    "pdb_box_vectors_nm": [
+      [
+        12.768400192260742,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        12.768400192260742,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        12.768400192260742
+      ]
+    ],
+    "system_particle_count": 199226,
+    "constraints": 191051,
+    "protein_constraint_count": 7922,
+    "force_settings": [
+      {
+        "forceGroup": "0",
+        "name": "HarmonicBondForce",
+        "type": "HarmonicBondForce",
+        "usesPeriodic": "0",
+        "version": "2"
+      },
+      {
+        "forceGroup": "0",
+        "name": "PeriodicTorsionForce",
+        "type": "PeriodicTorsionForce",
+        "usesPeriodic": "0",
+        "version": "2"
+      },
+      {
+        "alpha": "0",
+        "cutoff": "1",
+        "dispersionCorrection": "1",
+        "ewaldTolerance": ".0005",
+        "exceptionsUsePeriodic": "0",
+        "forceGroup": "0",
+        "includeDirectSpace": "1",
+        "ljAlpha": "0",
+        "ljnx": "0",
+        "ljny": "0",
+        "ljnz": "0",
+        "method": "4",
+        "name": "NonbondedForce",
+        "nx": "0",
+        "ny": "0",
+        "nz": "0",
+        "recipForceGroup": "-1",
+        "rfDielectric": "78.3",
+        "switchingDistance": "-1",
+        "type": "NonbondedForce",
+        "useSwitchingFunction": "0",
+        "version": "4"
+      },
+      {
+        "forceGroup": "0",
+        "frequency": "1",
+        "name": "CMMotionRemover",
+        "type": "CMMotionRemover",
+        "version": "1"
+      },
+      {
+        "forceGroup": "0",
+        "name": "HarmonicAngleForce",
+        "type": "HarmonicAngleForce",
+        "usesPeriodic": "0",
+        "version": "2"
+      }
+    ],
+    "force_entry_counts": {
+      "HarmonicBondForce/Bonds": 8051,
+      "PeriodicTorsionForce/Torsions": 55023,
+      "NonbondedForce/GlobalParameters": 0,
+      "NonbondedForce/ParticleOffsets": 0,
+      "NonbondedForce/ExceptionOffsets": 0,
+      "NonbondedForce/Particles": 199226,
+      "NonbondedForce/Exceptions": 270311,
+      "HarmonicAngleForce/Angles": 29108
+    },
+    "serialized_openmm_version": "8.4",
+    "virtual_sites": 0,
+    "protein_signature_hashes": {
+      "atom_labels": "4cafedec261f63d6116e6adb0eef3c5e651e02252ffd5302d01d55a1e896c95f",
+      "topology_bonds": "071089d0f927039f35fffe4d5bdc08438a8512f4a26587a17b7d89c54a28259e",
+      "protein_masses": "04b7a45d79a0495160906a16d63e5898cc9fb3b1f2b53921df56c0d14a1787fd",
+      "protein_constraints": "acd929e7d8c5f34fd7172f6c14a3c91b1cd58ebac333bad23e5787bee816f102",
+      "HarmonicBondForce_settings": "908ebd18897698c2da677bae88b477e971f78a4bc36765448733c00ad952bef9",
+      "HarmonicBondForce/Bonds": "84e54b549aea147ff13015c54f3df7f2e18860e21544920abf200c5bd86ef406",
+      "PeriodicTorsionForce_settings": "dfa5caf8cdbfd86d39b6a02163560d9e62201033ca465ff03f4641d2f76abe81",
+      "PeriodicTorsionForce/Torsions": "37ff4ec0643651917f6ddca661493f9f3a09b2a416d1570a6f06a3c5e5b978d8",
+      "NonbondedForce_settings": "c58884608f31955c57c4a249d3a0f861668610f99412b3fc62fdb746593b2eae",
+      "protein_nonbonded": "ad009e471bccea879ec762d80e7ca736f371d404bfb99f67df4efc2373f54ac6",
+      "NonbondedForce/Exceptions": "10183ecbd652f81fcfb90a12ddf66f598d741761dba9950733ba6c5c247ff878",
+      "CMMotionRemover_settings": "50dd8e1d2b6204b0317908d4f9e120f433e6369060eb4650c38bdec43f0435db",
+      "HarmonicAngleForce_settings": "e60fe1a0e6029b4e39c3d54c2bd46ec22ef449968ac8f4d17e2967291e83d708",
+      "HarmonicAngleForce/Angles": "4ffdac049ae6b39686b56b86d759e23cafe5c754e195507272fbb72f73760c35"
+    }
+  }
+]

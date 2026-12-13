@@ -1,0 +1,20 @@
+[
+  {
+    "replicate_a": 1,
+    "replicate_b": 2,
+    "identical_protein_parameters_and_force_settings": true,
+    "differences": {}
+  },
+  {
+    "replicate_a": 1,
+    "replicate_b": 3,
+    "identical_protein_parameters_and_force_settings": true,
+    "differences": {}
+  },
+  {
+    "replicate_a": 2,
+    "replicate_b": 3,
+    "identical_protein_parameters_and_force_settings": true,
+    "differences": {}
+  }
+]

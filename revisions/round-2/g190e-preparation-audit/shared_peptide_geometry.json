@@ -1,0 +1,107 @@
+[
+  {
+    "replicate": 1,
+    "prepared_nonpro_cis": [
+      {
+        "chain": 0,
+        "preceding": "LYS65",
+        "following": "THR66",
+        "omega_degrees": -6.4902663230896
+      },
+      {
+        "chain": 0,
+        "preceding": "PRO342",
+        "following": "PHE343",
+        "omega_degrees": -4.087986469268799
+      },
+      {
+        "chain": 1,
+        "preceding": "ARG333",
+        "following": "THR334",
+        "omega_degrees": 1.9395796060562134
+      }
+    ],
+    "upstream_holo_minimized_nonpro_cis": [
+      {
+        "chain": 0,
+        "preceding": "LYS65",
+        "following": "THR66",
+        "omega_degrees": 2.962792158126831
+      },
+      {
+        "chain": 0,
+        "preceding": "PRO342",
+        "following": "PHE343",
+        "omega_degrees": -8.542807579040527
+      },
+      {
+        "chain": 1,
+        "preceding": "ARG333",
+        "following": "THR334",
+        "omega_degrees": -3.0338761806488037
+      }
+    ]
+  },
+  {
+    "replicate": 2,
+    "prepared_nonpro_cis": [
+      {
+        "chain": 0,
+        "preceding": "LYS65",
+        "following": "THR66",
+        "omega_degrees": -8.81151294708252
+      },
+      {
+        "chain": 0,
+        "preceding": "PRO342",
+        "following": "PHE343",
+        "omega_degrees": -8.768052101135254
+      }
+    ],
+    "upstream_holo_minimized_nonpro_cis": [
+      {
+        "chain": 0,
+        "preceding": "LYS65",
+        "following": "THR66",
+        "omega_degrees": -24.20835304260254
+      },
+      {
+        "chain": 0,
+        "preceding": "PRO342",
+        "following": "PHE343",
+        "omega_degrees": -9.783004760742188
+      }
+    ]
+  },
+  {
+    "replicate": 3,
+    "prepared_nonpro_cis": [
+      {
+        "chain": 0,
+        "preceding": "LYS65",
+        "following": "THR66",
+        "omega_degrees": -12.951730728149414
+      },
+      {
+        "chain": 0,
+        "preceding": "PRO342",
+        "following": "PHE343",
+        "omega_degrees": -3.7074763774871826
+      }
+    ],
+    "upstream_holo_minimized_nonpro_cis": [
+      {
+        "chain": 0,
+        "preceding": "LYS65",
+        "following": "THR66",
+        "omega_degrees": -10.367337226867676
+      },
+      {
+        "chain": 0,
+        "preceding": "PRO342",
+        "following": "PHE343",
+        "omega_degrees": -9.414048194885254
+      }
+    ]
+  }
+]
