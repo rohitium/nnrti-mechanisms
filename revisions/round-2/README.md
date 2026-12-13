@@ -6,6 +6,13 @@ ci-2026-030865.R1. The requested resubmission date is 23 December 2026.
 Keep second-round analyses, drafts, and response materials here while work is
 in progress. The November submission in `../submission-ready/` remains frozen.
 
+## Cross-genotype disruption screen
+
+`panel-disruption-audit/` screens all 120 current local production RT
+trajectories and 16 perturbed-pose trajectories. Its README documents the
+methods, coverage limitations, severe G190E apo replicate 2 event, and the
+milder interface rearrangement in K103N+P225H apo replicate 3.
+
 ## G190E apo replicate 2 investigation
 
 `g190e-event-audit/` contains a preliminary coordinate audit prompted by
