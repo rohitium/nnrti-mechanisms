@@ -6,7 +6,7 @@ earlier manuscript files. No submitted documents were changed.
 ## Exact submitted Methods wording
 
 The structure-preparation paragraph in
-`../submission-ready/Manuscript-Clean.docx` states:
+`../round1/Manuscript-Clean.docx` states:
 
 > Missing heavy atoms were added, nonstandard residues were standardized, and
 > hydrogens were rebuilt consistently across WT and mutant systems.
@@ -65,7 +65,7 @@ the loops or repeat the panel follows from this wording check.
 ## Documents checked
 
 - Frozen `Manuscript-Clean.docx`, `Supporting-Information-Clean.docx`, and
-  `Response-to-Reviewers.docx` in `revisions/submission-ready/`.
+  `Response-to-Reviewers.docx` in `revisions/round1/`.
 - Original-submission manuscript and Supplementary Text.
 - Archived working `Manuscript-Revision-1.docx`,
   `Supplementary-Text-Revision-1.docx`, and `Response to Reviewers.docx`.

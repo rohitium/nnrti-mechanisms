@@ -10,7 +10,7 @@ from openpyxl import load_workbook
 from scipy import stats
 
 ROOT = Path(__file__).resolve().parents[1]
-SUBMITTED = ROOT/'revisions/submission-ready/Supplementary-Table-4.xlsx'
+SUBMITTED = ROOT/'revisions/round1/Supplementary-Table-4.xlsx'
 SOURCE = ROOT/'results/analysis/structural_metrics/tables/structural_metrics_per_replicate.csv'
 
 

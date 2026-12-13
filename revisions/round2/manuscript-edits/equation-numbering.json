@@ -1,0 +1,62 @@
+[
+  {
+    "number": 1,
+    "math_text": "C(τ)=t=1t=N-τ(xt-x)(xt+τ-x)t=1t=N(xt-x)2"
+  },
+  {
+    "number": 2,
+    "math_text": "xb=1nt=(b-1)n+1t=bnxt"
+  },
+  {
+    "number": 3,
+    "math_text": "SEM(n) = b(xb-x)2M(M-1)"
+  },
+  {
+    "number": 4,
+    "math_text": "∆E=Ecomplex-Ereceptor-Eligand"
+  },
+  {
+    "number": 5,
+    "math_text": "∆E=∆EvdW+∆Eelec+∆EGB+∆ESA"
+  },
+  {
+    "number": 6,
+    "math_text": "∆∆E = ∆EMut - ⟨∆EWT⟩"
+  },
+  {
+    "number": 7,
+    "math_text": "RT + DOR ⇌ RT · DOR,   ΔGbind"
+  },
+  {
+    "number": 8,
+    "math_text": "ΔΔGbind=ΔGbindMut-ΔGbindWT=ΔGholo-ΔGapo"
+  },
+  {
+    "number": 9,
+    "math_text": "ΔΔGbind=kΔΔGbind,k,  σ=kσk21/2"
+  },
+  {
+    "number": 10,
+    "math_text": "G=-kBTlnQ,  Qλ=dr dp exp-Hr,p,λkBT"
+  },
+  {
+    "number": 11,
+    "math_text": "Hr,p,λ=1-λHWTr,p+λHMutr,p"
+  },
+  {
+    "number": 12,
+    "math_text": "W=0τ∂Hr,p,λ∂λdλdt dt"
+  },
+  {
+    "number": 13,
+    "math_text": "exp-ΔGkBT=exp-WkBT"
+  },
+  {
+    "number": 14,
+    "math_text": "PFWPR-W=expW-ΔGkBT"
+  },
+  {
+    "number": 15,
+    "math_text": "i=1nFf​WiF-ΔGkBT=j=1nRf​WjR+ΔGkBT,  fx=11+ex"
+  }
+]

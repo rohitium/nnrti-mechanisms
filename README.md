@@ -4,7 +4,7 @@
 
 Division of Infectious Diseases, School of Medicine, Stanford University
 
-[Manuscript and supporting information](revisions/submission-ready/) · [Reproduce the results](REPRODUCE.md) · [Figures and tables](paper/ARTIFACTS.md) · [Repository guide](docs/REPOSITORY.md)
+[Current manuscript revision](revisions/round2/) · [November submission](revisions/round1/) · [Reproduce the results](REPRODUCE.md) · [Figures and tables](paper/ARTIFACTS.md) · [Repository guide](docs/REPOSITORY.md)
 
 ![Graphical abstract: molecular simulation of doravirine resistance in HIV-1 reverse transcriptase](paper/sources/TOC-Graphic.png)
 
@@ -38,7 +38,7 @@ Exports and rebuilds go to ignored `paper/generated/`. The submitted Word, PDF a
 
 | Directory | Purpose |
 |---|---|
-| `revisions/submission-ready/` | Frozen November submission: clean/marked manuscript, response, SI and seven workbooks |
+| `revisions/round1/` | Frozen November submission: clean/marked manuscript, response, SI and seven workbooks |
 | `paper/` | Artifact registry and map, submission checksums, editable sources and the generated paper collection |
 | `src/nnrti/` | Scientific code and analysis CLIs |
 | `data/`, `manifests/` | Experimental inputs, structures, preparation inputs and run provenance |

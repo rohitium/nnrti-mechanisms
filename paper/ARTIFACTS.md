@@ -1,6 +1,6 @@
 # Artifact map — submitted 10 November 2026
 
-The reference package is [revisions/submission-ready/](../revisions/submission-ready/). Current numbering is **6 main figures, 2 main tables, 7 supplementary figures, 7 supplementary tables**. Historical filenames below are retained to avoid breaking analysis paths.
+The reference package is [revisions/round1/](../revisions/round1/). Current numbering is **6 main figures, 2 main tables, 7 supplementary figures, 7 supplementary tables**. Historical filenames below are retained to avoid breaking analysis paths.
 
 The machine-readable [artifact registry](artifacts.json) contains all 22 final labels.
 Run `../workflows/05_manuscript_artifacts.sh` from an activated environment (or the

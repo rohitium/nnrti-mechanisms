@@ -1,0 +1,35 @@
+{
+  "Manuscript-Clean": {
+    "citation_instruction_nodes_preserved": 667,
+    "original_images": 8,
+    "current_images": 8
+  },
+  "Supporting-Information-Clean": {
+    "citation_instruction_nodes_preserved": 0,
+    "original_images": 7,
+    "current_images": 8
+  },
+  "round1_files_unchanged": 16,
+  "abstract_unchanged": true,
+  "equation_numbers": [
+    "(1)",
+    "(2)",
+    "(3)",
+    "(4)",
+    "(5)",
+    "(6)",
+    "(7)",
+    "(8)",
+    "(9)",
+    "(10)",
+    "(11)",
+    "(12)",
+    "(13)",
+    "(14)",
+    "(15)"
+  ],
+  "scheme_1_present": true,
+  "marked_copy_unchanged": true,
+  "six_replicate_figure_rows": 1099,
+  "holo_replicate_3_not_extrapolated": true
+}

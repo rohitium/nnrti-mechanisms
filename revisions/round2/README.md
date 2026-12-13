@@ -4,7 +4,15 @@ Working area for the revision requested on 9 December 2026 for manuscript
 ci-2026-030865.R1. The requested resubmission date is 23 December 2026.
 
 Keep second-round analyses, drafts, and response materials here while work is
-in progress. The November submission in `../submission-ready/` remains frozen.
+in progress. The November submission in `../round1/` remains frozen.
+
+## Working submission files
+
+The current clean drafts are `Manuscript-Clean.docx` and `Supporting-Information-Clean.docx`. They include postal codes, numbered equations (1)–(15), Scheme 1, the local pose-recovery result, and Supplementary Section 10 / Figure 8 comparing all six G190E trajectories. `Response-to-Reviewers.docx` is the new second-round response in the prior response’s format. The SI cover page now lists Figure 8 and includes the postal code. The regenerated SI PDF matches the current clean SI document.
+
+`Manuscript-Marked.docx` is still the unchanged round-one copy included when the package was duplicated. **It is not the round-two marked manuscript and must not be uploaded as the new marked file.** Generate the final marked copy in Microsoft Word after the clean draft is approved. The seven supplementary workbooks and standalone TOC files are unchanged copies.
+
+The first-round documents are preserved byte for byte under `../round1/`. Changes in this folder have not been uploaded to the ACS portal. `manuscript-edits/` contains the reproducible document edits, the six-replicate figure and data, and validation notes.
 
 ## Interpretation of the audits
 

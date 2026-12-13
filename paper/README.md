@@ -1,6 +1,6 @@
 # Manuscript materials
 
-The [November 10 submitted package](../revisions/submission-ready/) is the reference version. [ARTIFACTS.md](ARTIFACTS.md) maps its figures and tables to data and build commands.
+The [November 10 submitted package](../revisions/round1/) is the reference version. [ARTIFACTS.md](ARTIFACTS.md) maps its figures and tables to data and build commands.
 
 - `sources/Figures.pptx`: latest editable figure deck; compare with final embedded artwork before editing because some panels were replaced directly in Word.
 - `sources/figure1/`: structure artwork and supporting exports for Figure 1.

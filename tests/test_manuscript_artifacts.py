@@ -24,8 +24,8 @@ import pytest
 
 REPO = Path(__file__).resolve().parents[1]
 TABLE2 = REPO / "paper/tables/Table-2-energetics.csv"
-SUPP3 = REPO / "revisions/submission-ready/Supplementary-Table-3.xlsx"
-SUPP4 = REPO / "revisions/submission-ready/Supplementary-Table-4.xlsx"
+SUPP3 = REPO / "revisions/round1/Supplementary-Table-3.xlsx"
+SUPP4 = REPO / "revisions/round1/Supplementary-Table-4.xlsx"
 PANEL_DDG = REPO / "results/analysis/fep_pmx/panel_ddg.csv"
 
 

@@ -23,7 +23,7 @@ from importlib.metadata import version
 from lxml import etree
 from nnrti.paths import REPO_ROOT
 
-SUBMISSION = REPO_ROOT / 'revisions/submission-ready'
+SUBMISSION = REPO_ROOT / 'revisions/round1'
 NS = {'w': 'http://schemas.openxmlformats.org/wordprocessingml/2006/main',
       'a': 'http://schemas.openxmlformats.org/drawingml/2006/main',
       'r': 'http://schemas.openxmlformats.org/officeDocument/2006/relationships'}

@@ -10,7 +10,7 @@ import pandas as pd
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--table', type=Path, default=Path('revisions/submission-ready/Supplementary-Table-4.xlsx'))
+    p.add_argument('--table', type=Path, default=Path('revisions/round1/Supplementary-Table-4.xlsx'))
     p.add_argument('--output-dir', type=Path, default=Path('results/analysis/supplementary_figures'))
     args = p.parse_args()
     d = pd.read_excel(args.table, sheet_name='Per-replicate')

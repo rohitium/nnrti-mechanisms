@@ -1,6 +1,6 @@
 # Project operating notes
 
-Start with README.md, REPRODUCE.md, docs/REPOSITORY.md and paper/ARTIFACTS.md. Run workflows/05_manuscript_artifacts.sh to build the numbered paper collection and test reports. The frozen reference is the local JCIM package submitted 10 November 2026 in revisions/submission-ready/. Never overwrite it during regeneration; use paper/generated/. Abstract and author-reviewed manuscript wording are not cleanup targets.
+Start with README.md, REPRODUCE.md, docs/REPOSITORY.md and paper/ARTIFACTS.md. Run workflows/05_manuscript_artifacts.sh to build the numbered paper collection and test reports. The frozen reference is the local JCIM package submitted 10 November 2026 in revisions/round1/. Never overwrite it during regeneration; use paper/generated/. Abstract and author-reviewed manuscript wording are not cleanup targets.
 
 ## Repository safety
 

@@ -12,7 +12,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output-dir', type=Path, default=Path('results/analysis/supplementary_figures'))
     args = parser.parse_args()
-    table = pd.read_excel('revisions/submission-ready/Supplementary-Table-4.xlsx', sheet_name='Per-replicate')
+    table = pd.read_excel('revisions/round1/Supplementary-Table-4.xlsx', sheet_name='Per-replicate')
     labels = [g for g in dict.fromkeys(table.Genotype) if g != 'F227C']
     holo = pd.read_csv('results/.checkpoints/.checkpoint_pocket_volume_profiles.csv')
     holo = holo.rename(columns={'pocket_volume_proxy_angstrom3': 'volume', 'frame_index': 'frame'})
