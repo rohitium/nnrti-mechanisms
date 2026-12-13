@@ -9,10 +9,12 @@ prepared PDB/XML pairs and traced their protein structures to the local
 No replicate-2-specific topology, protonation, force-field, restraint, severe
 initial clash, or static starting-energy anomaly was found. However, **all
 three preparations contain direct peptide bonds across four unresolved
-segments of the crystal source**. This is a shared model/preparation concern
-and prevents treating agreement among the preparations as evidence that the
-models are artifact-free. Its causal role in replicate 2's disruption remains
-unproven.
+segments of the crystal source**. This establishes a shared modeling choice,
+not a demonstrated simulation failure or an explanation for replicate 2.
+Its effects on the reported observables have not been quantified. The later
+panel screen found no comparable structural deterioration in the other 119
+production trajectories, which supports gross structural stability of these
+models while leaving the specific impact of loop treatment untested.
 
 ## Exact system comparison
 
@@ -87,7 +89,8 @@ These models retain exactly the same observed protein-residue counts as the
 crystal source, rather than restoring the unresolved segments. Missing loops
 are effectively shortened to direct peptide connections. In particular, the
 16-residue p51 gap is closed by a single bond. This changes protein connectivity
-and can impose nonnative geometry; it is not merely a PBC display issue.
+and may alter local geometry or domain coupling; the magnitude of any effect
+on the reported results is untested. It is not merely a PBC display issue.
 
 The current preparation code at `src/nnrti/md/openmm/structure.py` explicitly
 clears `fixer.missingResidues` after finding missing residues, then adds missing
@@ -96,13 +99,28 @@ the current code does not establish which historical commit built each asset.
 The already-minimized upstream holo inputs also contain the p66 Lys65–Thr69
 shortcut (renumbered Lys65–Thr66), with cis geometry, so this feature precedes
 apo solvation. A separate cis Pro345–Phe346 peptide is present in the original
-crystal and should not be conflated with the omitted-loop problem.
+crystal and should not be conflated with the omitted-loop treatment.
 
-This shared issue does not explain why only replicate 2 deteriorates. A shared
-model defect can nevertheless produce stochastic failures in only one run.
-Gap handling should be investigated before interpreting its disruption as a
-biological effect of G190E. No conclusion about the other genotypes' prepared
-topologies is established by this three-replicate preparation audit.
+This shared feature does not explain why only replicate 2 deteriorates.
+Neither a preparation artifact nor a biological G190E effect is established.
+Comparative stability is evidence against widespread structural failure; it
+does not quantify effects on native conformational populations or binding
+energies. A targeted comparison with an alternative loop treatment could
+test sensitivity if needed. No blanket requirement to repeat the simulations
+follows from this connectivity audit. The separate panel-gap audit extends
+the topology check to all genotypes and both states.
+
+## Interpretation alongside the FEP results
+
+The manuscript reports retrospective susceptibility-category agreement for
+10 of 13 established phenotypes (3/4 susceptible and 7/9 resistant genotypes).
+This is empirical evidence that the simulations retain useful information
+about mutation-dependent binding effects within the shared structural model.
+Together with the panel's structural stability, it supports the study's
+scoped mechanistic interpretation. The shared loop approximation should be
+reported as a modeling choice with unquantified sensitivity, not characterized
+as a demonstrated fatal flaw. Limited quantitative fold-change correlation
+and the exceptions remain part of the manuscript's stated limitations.
 
 ## Provenance limits and files
 

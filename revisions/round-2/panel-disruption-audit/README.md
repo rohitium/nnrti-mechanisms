@@ -101,6 +101,20 @@ of recurrence weakens a claim of reproducible G190E-driven disruption but
 neither establishes an artifact nor excludes an increased mutation-specific
 probability. These trajectories do not support estimating event rates.
 
+## Interpretation alongside the preparation and FEP audits
+
+The same four loop connections occur in all 120 prepared production systems.
+Only G190E apo replicate 2 shows the severe deterioration described here;
+the other 119 trajectories support gross structural stability of the modeled
+systems. Separately, FEP classifications agree with susceptibility categories
+for 10 of 13 established phenotypes, providing empirical evidence of useful
+mutation-dependent binding information. These results support a scoped
+mechanistic interpretation within the shared model. The connectivity finding
+alone does not establish an unacceptable design, invalidate the results,
+identify the cause of the G190E event, or require repeating simulations.
+The impact of alternative loop treatment remains unquantified, and limited
+quantitative phenotype agreement remains a stated limitation.
+
 ## Files and reproduction
 
 - `screen.py`: read-only screen; run with `PYTHONNOUSERSITE=1` in `nnrti-prep`.
