@@ -2,21 +2,22 @@
 
 ## Clean documents
 
-The reproducible editor starts from the immutable `../../round1/` files and
-writes the working copies in `../`. It preserves original citation-field
+The initial editor starts from the immutable `../../../round1/` files and
+writes the working copies in `../../`. It preserves original citation-field
 instructions, embedded artwork and the abstract. Changes are:
 
 - Add Stanford postal code 94305 to the front affiliations in the manuscript,
   SI and SI cover page, matching the existing author-information addresses.
 - Number 15 displayed equations, including three statistical definitions
   previously inline and the single binding reaction as eq (7). Grouped
-  definitions remain under one display number. The binding arrow uses a
-  standard equilibrium glyph for dependable rendering. Label the previously
+  definitions remain under one display number. The original binding reaction is retained, with ΔGbind above its
+  right-pointing arrow. Explicit equation-cell widths prevent Word from
+  compressing formulas into half-width columns. Label the previously
   unlabelled Methods thermodynamic cycle Scheme 1 and cite it in the text.
 - Quantify local pose recovery in the Results (10/16; every perturbation below
   3 Å RMSD) following minimization and 2 ns MD, while retaining the six failures
   and the distinction from exhaustive sampling.
-- Add Results and Discussion text on the single G190E apo unfolding event,
+- Add a Methods pointer and Discussion text on the single G190E apo unfolding event,
   Supplementary Section 10 and Figure 8; update SI contents descriptions.
 - Retain the existing final-page TOC graphic and remove its standalone label
   to satisfy the decision letter's no-caption requirement.
@@ -24,8 +25,8 @@ instructions, embedded artwork and the abstract. Changes are:
   from their inline images; their initial letters otherwise joined image lines
   in the LibreOffice rendering. No original figure artwork was altered.
 - Create the new second-round response using the prior response's formatting.
-  The marked manuscript remains the copied round-one reference for replacement
-  by the final Word comparison; it has not been generated here.
+  The current marked manuscript is the author-generated Word comparison; its
+  accepted text matches the latest clean manuscript.
 
 ## Guidelines and literature check
 
@@ -64,15 +65,16 @@ and their definitions are described in the new SI section and caption.
 ## Validation and reproduction
 
 - Run the plotting script with `PYTHONNOUSERSITE=1` in `nnrti-prep`.
-- Run `edit_documents.py` and `verify_documents.py` with the bundled documents
-  Python. The latter verifies source hashes, preserved fields/images/abstract,
-  equation numbering and all six figure records.
+- Run `verify_documents.py` with the bundled documents Python for final checks.
+  `edit_documents.py` records the initial build only: do not rerun it over the
+  final documents, which incorporate subsequent author edits, Zotero citations,
+  and the final figure placement.
 - The relocated frozen-package checker passes all 15 publication-file hashes.
   The additional preservation manifest includes the original README and
   excludes OS metadata. The 16 existing manuscript-artifact/reproduction tests
   passed after updating their frozen-source paths.
 - The final manuscript, SI, response and cover were rendered and all pages
-  visually inspected. Final counts are 55, 16, 2 and 1 pages respectively.
+  visually inspected. Initial counts were 55, 16, 2 and 1 pages respectively.
   The two caption fixes changed only manuscript page 21 and SI page S14 in
   the rendered output; those pages were re-inspected. Previews stay in the
   temporary rendering directory; the SI PDF in the working package is current.

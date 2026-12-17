@@ -10,7 +10,7 @@ import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 
 OUT=Path(__file__).resolve().parent
-ROOT=OUT.parents[2]
+ROOT=OUT.parents[3]
 data=pd.read_csv(OUT.parent/'panel-disruption-audit/frame_metrics.csv')
 rows=[]
 fig,axs=plt.subplots(3,2,figsize=(6.5,7.1),sharex=True,sharey='row')

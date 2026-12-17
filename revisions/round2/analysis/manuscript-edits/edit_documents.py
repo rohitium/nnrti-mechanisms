@@ -15,7 +15,7 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.enum.table import WD_TABLE_ALIGNMENT,WD_CELL_VERTICAL_ALIGNMENT
 
 OUT=Path(__file__).resolve().parent
-ROUND2=OUT.parent
+ROUND2=OUT.parent.parent
 ROUND1=ROUND2.parent/'round1'
 NS={'w':'http://schemas.openxmlformats.org/wordprocessingml/2006/main','m':'http://schemas.openxmlformats.org/officeDocument/2006/math'}
 
@@ -60,16 +60,17 @@ def add_after(anchor,text,prototype):
 
 equation_records=[]
 def equation(doc,math,anchor,number):
+    # Preserve original formula; express the inherited under-arrow object as
+    # an upper limit so its free-energy label stays above the arrow in renderers.
+    math=deepcopy(math)
     if number==7:
-        # A standard equilibrium glyph renders consistently in Word and
-        # LibreOffice, unlike the inherited under-arrow group-character object.
-        original=math;math=OxmlElement('m:oMath')
-        def mr(text):
-            r=OxmlElement('m:r');pr=OxmlElement('w:rPr');fonts=OxmlElement('w:rFonts')
-            fonts.set(qn('w:ascii'),'Cambria Math');fonts.set(qn('w:hAnsi'),'Cambria Math');pr.append(fonts);r.append(pr)
-            t=OxmlElement('m:t');t.text=text;t.set(qn('xml:space'),'preserve');r.append(t);return r
-        math.append(mr('RT + DOR ⇌ RT · DOR,   Δ'))
-        math.append(deepcopy(original.find('.//'+qn('m:sSub'))))
+        g=math.find('.//'+qn('m:groupChr'))
+        lim=OxmlElement('m:limUpp');e=OxmlElement('m:e');r=OxmlElement('m:r')
+        text=OxmlElement('m:t');text.text='⟶';r.append(text);e.append(r);lim.append(e)
+        label=OxmlElement('m:lim')
+        for child in g.find(qn('m:e')).find(qn('m:box')).find(qn('m:e')):
+            label.append(deepcopy(child))
+        lim.append(label);g.getparent().replace(g,lim)
     table=doc.add_table(rows=1,cols=2);table.alignment=WD_TABLE_ALIGNMENT.CENTER
     table.autofit=False;table.columns[0].width=Inches(6.0);table.columns[1].width=Inches(.5)
     pr=table._tbl.tblPr
@@ -82,6 +83,7 @@ def equation(doc,math,anchor,number):
         cp=c.paragraphs[0];cp.paragraph_format.space_before=Pt(2);cp.paragraph_format.space_after=Pt(6)
         cp.paragraph_format.keep_together=True
     left,right=table.rows[0].cells
+    left.width=Inches(6.0);right.width=Inches(.5)
     left.paragraphs[0].alignment=WD_ALIGN_PARAGRAPH.CENTER
     left.paragraphs[0]._p.append(deepcopy(math))
     right.paragraphs[0].alignment=WD_ALIGN_PARAGRAPH.RIGHT
@@ -117,7 +119,7 @@ replace(mp[81],
     'We find that perturbations up to 3 Å in DOR RMSD from the starting pose return to the sampled WT RT–DOR binding-pose basin (Supplementary Figure 2).',
     'After minimization and 2 ns MD, ten of sixteen starting poses, including every perturbation below 3 Å RMSD, recovered the sampled WT RT–DOR basin (Supplementary Figure 2). This recovery supports the local robustness of the sampled binding configuration; the six larger perturbations did not return on this timescale.')
 event_result=('One of the three unliganded G190E replicates underwent loss of native intersubunit contacts around 20 ns, followed by pronounced expansion of both subunits and loss of secondary structure, consistent with unfolding (Supplementary Section 10 and Supplementary Figure 8). The other two unliganded replicates and all three available DOR-bound trajectories retained compact subunits. Thus, the excluded conformations represent broader structural disruption rather than a localized pocket opening.')
-add_after(mp[104],event_result,mp[104])
+replace(mp[26], 'Replicate means were calculated from the retained frames (Supplementary Table 4).', 'Replicate means were calculated from the retained frames (Supplementary Table 4). The structural disruption in this replicate and comparison with the other two G190E unliganded replicates and all three available DOR-bound trajectories are analyzed without frame exclusion in Supplementary Section 10 and Supplementary Figure 8.')
 event_discussion=('The unfolding event in one unliganded G190E replicate is qualitatively consistent with experimental reports of impaired virion-associated RT activity and replication, altered polyprotein processing, and increased susceptibility of G190E RT to degradation by viral protease.[CITE:79,95] This suggests a possible connection between structural instability and functional impairment. The single event does not establish a mutation-specific unfolding probability or a physiological pathway, and RT maturation and proteolysis are not simulated here.')
 add_after(mp[120],event_discussion,mp[120])
 replace(mp[127],'and distributions of RT–DOR interactions, RT conformational features, and binding-associated changes (Supplementary Figures 1–7)',
@@ -139,7 +141,7 @@ heading.paragraph_format.page_break_before=True
 def si_body(text):
     p=si.add_paragraph();p._p.getparent().replace(p._p,paragraph(text,sp[46]));return p
 si_body('To examine the structural event independently of the pocket-integrity filter, we compared all saved frames from the three G190E unliganded replicates with the three DOR-bound replicates (Supplementary Figure 8). Protein chains were reconstructed as whole molecules from the current raw trajectories. For each replicate, reference intersubunit contacts were defined as p66–p51 Cα pairs within 8 Å in its first saved frame; retention was the fraction remaining within 12 Å, using periodic minimum-image distances. We also measured each subunit’s Cα radius of gyration and the fraction of residues classified as helical or β-strand by DSSP. No frames were excluded from this analysis.')
-si_body('Unliganded replicate 2 lost its native interface contacts around 20–25 ns, followed by substantial subunit expansion and progressive loss of secondary structure. From the first saved frame to 100 ns, p66 and p51 Cα radii of gyration increased from 33.5 and 24.9 Å to 70.6 and 51.1 Å, respectively; the helical/β-strand fraction fell from approximately 55% to 40%. These changes are consistent with unfolding rather than a local pocket opening. Both other unliganded replicates and the three available DOR-bound trajectories retained compact subunits and largely preserved their reference interface contacts and secondary structure. DOR-bound replicate 3 is shown only through its available coordinate record, approximately 77.7 ns.')
+si_body('Unliganded replicate 2 lost its native interface contacts around 20–25 ns, followed by substantial subunit expansion and progressive loss of secondary structure. From the first saved frame to 100 ns, p66 and p51 Cα radii of gyration increased from 33.5 and 24.9 Å to 70.6 and 51.1 Å, respectively; the helical/β-strand fraction fell from approximately 55% to 40%. These changes are consistent with unfolding rather than a local pocket opening. Both other unliganded replicates and the three available DOR-bound trajectories retained compact subunits and largely preserved their reference interface contacts and secondary structure.')
 si_body('The event has plausible mechanistic relevance: Huang et al. (2003) linked G190 substitutions, including G190E, to impaired virion-associated RT activity and replication and altered polyprotein processing. Dunn et al. (2015) linked G190E to RT instability and enhanced degradation by viral protease. The observed unfolding is qualitatively compatible with these findings, but these experiments concern virions or polyprotein expression, unlike the isolated RT simulations at 300 K. Within the shared structural model, one event cannot establish a mutation-specific unfolding rate or demonstrate maturation or proteolysis. The same trajectories support examining this event as a possible instability while retaining the intact-pocket restriction for pocket-specific averages.')
 si_body('Huang, W.; Gamarnik, A.; Limoli, K.; Petropoulos, C. J.; Whitcomb, J. M. Amino Acid Substitutions at Position 190 of Human Immunodeficiency Virus Type 1 Reverse Transcriptase Increase Susceptibility to Delavirdine and Impair Virus Replication. Journal of Virology 2003, 77, 1512–1523. https://doi.org/10.1128/jvi.77.2.1512-1523.2003')
 si_body('Dunn, L. L.; Boyer, P. L.; McWilliams, M. J.; Smith, S. J.; Hughes, S. H. Mutations in Human Immunodeficiency Virus Type 1 Reverse Transcriptase That Make It Sensitive to Degradation by the Viral Protease in Virions Are Selected against in Patients. Virology 2015, 484, 127–135. https://doi.org/10.1016/j.virol.2015.05.020')
@@ -147,7 +149,7 @@ pic=si.add_paragraph();pic.paragraph_format.page_break_before=True
 pic.paragraph_format.space_after=Pt(0);pic.paragraph_format.keep_with_next=True
 pic.alignment=WD_ALIGN_PARAGRAPH.CENTER
 pic.add_run().add_picture(str(OUT/'G190E-six-replicate-event-metrics.png'),width=Inches(6.25))
-caption=si.add_paragraph('Supplementary Figure 8. Structural stability of all six G190E replicates. Left: unliganded RT; right: DOR-bound RT. (A, B) Fraction of reference intersubunit Cα contacts retained. (C, D) Subunit Cα radii of gyration: solid, p66; dashed, p51. (E, F) Fraction of protein residues classified as helical or β-strand by DSSP. Colors identify replicates throughout; interface and secondary-structure panels additionally distinguish replicates by line style. Shading marks 19.5–21.5 ns in the unliganded panels. Every saved frame is included. Holo times use the archived per-frame timing metadata; replicate 3 ends at approximately 77.7 ns and is not extrapolated.')
+caption=si.add_paragraph('Supplementary Figure 8. Structural stability of all six G190E replicates. Left: unliganded RT; right: DOR-bound RT. (A, B) Fraction of reference intersubunit Cα contacts retained. (C, D) Subunit Cα radii of gyration: solid, p66; dashed, p51. (E, F) Fraction of protein residues classified as helical or β-strand by DSSP. Colors identify replicates throughout; interface and secondary-structure panels additionally distinguish replicates by line style. Shading marks 19.5–21.5 ns in the unliganded panels. Every saved frame is included. Holo times use the archived per-frame timing metadata.')
 caption.paragraph_format.space_after=Pt(0)
 for r in caption.runs:r.font.name='Times New Roman';r.font.size=Pt(10)
 si.save(ROUND2/'Supporting-Information-Clean.docx')

@@ -10,7 +10,7 @@ import numpy as np
 from openmm import app, unit as u
 
 OUT=Path(__file__).resolve().parent
-ROOT=OUT.parents[2]
+ROOT=OUT.parents[3]
 src=app.PDBxFile(str(ROOT/'data/structures/4NCG.cif'))
 chains=[list(c.residues()) for c in list(src.topology.chains())[:2]]
 sx=np.array(src.positions.value_in_unit(u.nanometer))

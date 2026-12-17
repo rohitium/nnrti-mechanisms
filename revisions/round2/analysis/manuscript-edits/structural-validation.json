@@ -1,0 +1,27 @@
+{
+  "round1_files_unchanged": 16,
+  "verbatim_italicized_quotes": 11,
+  "marked_accepted_text_matches_clean": true,
+  "equation_numbers": [
+    "(1)",
+    "(2)",
+    "(3)",
+    "(4)",
+    "(5)",
+    "(6)",
+    "(7)",
+    "(8)",
+    "(9)",
+    "(10)",
+    "(11)",
+    "(12)",
+    "(13)",
+    "(14)",
+    "(15)"
+  ],
+  "si_figure_before_text": true,
+  "si_references_last": true,
+  "si_zotero_citations": 2,
+  "si_zotero_bibliography": true,
+  "six_replicate_figure_rows": 1099
+}

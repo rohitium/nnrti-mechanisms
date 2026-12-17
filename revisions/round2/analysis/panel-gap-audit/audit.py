@@ -13,7 +13,7 @@ from Bio.Align import PairwiseAligner
 from openmm import app, unit as u
 
 OUT=Path(__file__).resolve().parent
-ROOT=OUT.parents[2]
+ROOT=OUT.parents[3]
 MD=ROOT/'results/md_runs'
 AA={'ALA':'A','ARG':'R','ASN':'N','ASP':'D','CYS':'C','GLN':'Q','GLU':'E','GLY':'G','HIS':'H',
     'ILE':'I','LEU':'L','LYS':'K','MET':'M','PHE':'F','PRO':'P','SER':'S','THR':'T','TRP':'W','TYR':'Y','VAL':'V'}

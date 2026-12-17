@@ -6,7 +6,7 @@ earlier manuscript files. No submitted documents were changed.
 ## Exact submitted Methods wording
 
 The structure-preparation paragraph in
-`../round1/Manuscript-Clean.docx` states:
+`../../round1/Manuscript-Clean.docx` states:
 
 > Missing heavy atoms were added, nonstandard residues were standardized, and
 > hydrogens were rebuilt consistently across WT and mutant systems.

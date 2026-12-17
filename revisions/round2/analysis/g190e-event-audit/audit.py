@@ -15,7 +15,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
 OUT = Path(__file__).resolve().parent
-ROOT = OUT.parents[2]
+ROOT = OUT.parents[3]
 RUN = ROOT / 'results/md_runs/apo/g190e/rep_02'
 top = str(RUN / 'g190e_rep02_analysis_topology.pdb')
 t = md.load(str(RUN / 'g190e_rep02_analysis_pbcfix.dcd'), top=top)

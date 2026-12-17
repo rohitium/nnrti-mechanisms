@@ -13,7 +13,7 @@ import mdtraj as md
 from scipy.spatial import cKDTree
 
 OUT=Path(__file__).resolve().parent
-ROOT=OUT.parents[2]
+ROOT=OUT.parents[3]
 BASE=ROOT/'results/md_runs/apo/g190e'
 POCKET={100,101,103,106,107,108,179,181,188,189,190,227,229,234,318}
 

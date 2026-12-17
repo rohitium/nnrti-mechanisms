@@ -10,7 +10,7 @@ import openmm as mm
 from openmm import app, unit as u
 
 OUT=Path(__file__).resolve().parent
-ROOT=OUT.parents[2]
+ROOT=OUT.parents[3]
 results=[]
 for rep in [1,2,3]:
     assets=ROOT/f'results/md_runs/apo/g190e/rep_{rep:02d}/assets'

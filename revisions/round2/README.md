@@ -10,9 +10,9 @@ in progress. The November submission in `../round1/` remains frozen.
 
 The current clean drafts are `Manuscript-Clean.docx` and `Supporting-Information-Clean.docx`. They include postal codes, numbered equations (1)–(15), Scheme 1, the local pose-recovery result, and Supplementary Section 10 / Figure 8 comparing all six G190E trajectories. `Response-to-Reviewers.docx` is the new second-round response in the prior response’s format. The SI cover page now lists Figure 8 and includes the postal code. The regenerated SI PDF matches the current clean SI document.
 
-`Manuscript-Marked.docx` is still the unchanged round-one copy included when the package was duplicated. **It is not the round-two marked manuscript and must not be uploaded as the new marked file.** Generate the final marked copy in Microsoft Word after the clean draft is approved. The seven supplementary workbooks and standalone TOC files are unchanged copies.
+`Manuscript-Marked.docx` is the current Word comparison. Its accepted text matches `Manuscript-Clean.docx` exactly; it contains tracked insertions and deletions and no comments. The seven supplementary workbooks and standalone TOC files remain unchanged copies.
 
-The first-round documents are preserved byte for byte under `../round1/`. Changes in this folder have not been uploaded to the ACS portal. `manuscript-edits/` contains the reproducible document edits, the six-replicate figure and data, and validation notes.
+The first-round documents are preserved byte for byte under `../round1/`. Changes in this folder have not been uploaded to the ACS portal. `analysis/manuscript-edits/` contains the initial document-building scripts, the six-replicate figure and data, and validation notes. The submission documents include subsequent manual author edits; do not regenerate them with the initial builder.
 
 ## Interpretation of the audits
 
@@ -32,26 +32,26 @@ demonstrated errors. The cause of the isolated G190E apo event remains unknown.
 
 ## Cross-genotype disruption screen
 
-`panel-gap-audit/` checks the actual prepared XML force terms for all 120
+`analysis/panel-gap-audit/` checks the actual prepared XML force terms for all 120
 production systems. Every apo and holo replicate contains all four direct
-connections across unresolved crystal segments. `manuscript-wording-check.md`
+connections across unresolved crystal segments. `analysis/manuscript-wording-check.md`
 compares this finding with the submitted and selected archived Methods wording.
 
-`panel-disruption-audit/` screens all 120 current local production RT
+`analysis/panel-disruption-audit/` screens all 120 current local production RT
 trajectories and 16 perturbed-pose trajectories. Its README documents the
 methods, coverage limitations, severe G190E apo replicate 2 event, and the
 milder interface rearrangement in K103N+P225H apo replicate 3.
 
 ## G190E apo replicate 2 investigation
 
-`g190e-preparation-audit/` compares all three prepared G190E apo systems and
+`analysis/g190e-preparation-audit/` compares all three prepared G190E apo systems and
 starting structures. It finds no obvious replicate-2-specific setup anomaly,
 but identifies four direct peptide connections across unresolved crystal
 segments in all three systems. See its README for explicit bond evidence and
 the distinction between the shared modeling approximation and an established cause
 of the replicate-2 disruption.
 
-`g190e-event-audit/` contains a preliminary coordinate audit prompted by
+`analysis/g190e-event-audit/` contains a preliminary coordinate audit prompted by
 Reviewer 1's question about the excluded unliganded frames:
 
 - `audit.py`: reproducible, read-only analysis of the existing raw and
