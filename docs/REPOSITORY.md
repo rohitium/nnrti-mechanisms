@@ -1,13 +1,8 @@
 # Repository structure
 
-## Start here
+The [manuscript and Supporting Information](../revisions/round2/) report the study results. To trace a result to its inputs or run the analysis locally, use the [figure and table guide](../paper/ARTIFACTS.md) and the [reproduction instructions](../REPRODUCE.md).
 
-The root README gives setup and the one-command paper build. The final manuscript is in [revisions/round2/](../revisions/round2/). Run `workflows/05_manuscript_artifacts.sh`
-and open `paper/generated/paper/README.md` to find the November figures and tables.
-[ARTIFACTS.md](../paper/ARTIFACTS.md) explains inputs, methods and curated components;
-`paper/artifacts.json` supplies the publication labels used by the collection.
-
-## One role per directory
+## Code, data and outputs
 
 | Directory | Role |
 |---|---|
@@ -21,7 +16,7 @@ and open `paper/generated/paper/README.md` to find the November figures and tabl
 | `paper/generated/paper/` | Recreated collection under final publication labels |
 | `paper/generated/validation/` | Recreated test logs and verification reports |
 | `revisions/round2/` | Final manuscript, Supporting Information and revision analyses |
-| `revisions/round1/` | November revision |
+| `revisions/round1/` | Source documents used by the figure and table exporter |
 | `docs/`, `ops/` | Methods and operational procedures |
 | `archive/` | Historical material and ignored local recovery copies |
 

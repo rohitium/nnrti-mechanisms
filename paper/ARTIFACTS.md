@@ -1,12 +1,8 @@
-# Artifact map — submitted 10 November 2026
+# Figure and table guide
 
-The [final manuscript](../revisions/round2/) also includes [Supplementary Figure 8](../revisions/round2/analysis/manuscript-edits/). This map covers [revisions/round1/](../revisions/round1/). The November package contains **6 main figures, 2 main tables, 7 supplementary figures, 7 supplementary tables**. Historical filenames below are retained to avoid breaking analysis paths.
+Use the tables below to locate source data, identify curated artwork and regenerate plots or workbooks. Run commands from the repository root after following the [environment setup](../REPRODUCE.md).
 
-The machine-readable [artifact registry](artifacts.json) contains the 22 November labels.
-Run `../workflows/05_manuscript_artifacts.sh` from an activated environment (or the
-root-relative path `./workflows/05_manuscript_artifacts.sh` from the repository root).
-The resulting `generated/paper/README.md` links every submitted artifact and supported
-rebuild; `generated/reproduction.json` and `generated/validation/` record provenance and tests.
+The [workflow registry](artifacts.json) lists the figures and tables exported from [the first revision](../revisions/round1/). The table below also links analyses supplied separately with the [accepted manuscript](../revisions/round2/).
 
 ## Exact submitted artwork and tables
 
@@ -39,6 +35,7 @@ Paths in the input column are relative to `results/analysis/` unless stated othe
 | SFigure 5: eight RT–DOR distributions | `dor-violins` | `mechanisms/mechanism_coordinates.csv`, `mechanisms/dor_moiety_contacts_per_frame.csv` | `supplementary_figure_dor_contact_violins.png` |
 | SFigure 6: ten RT distributions, both states | `rt-violins` | `chi1_apo_holo/tables/chi1_per_frame.csv`, `pocket_volume/`, `protein_level/`, `protein_level_apo/`, structural per-replicate CSV | `rt-violins/supplementary_figure_rt_metric_violins.png` |
 | SFigure 7: binding-associated geometric changes | `heatmaps` | Structural per-replicate CSV above | `heatmaps/plots/figure3B_rt_induced_fit.png` |
+| SFigure 8: G190E trajectory comparison | [Plotting script](../revisions/round2/analysis/manuscript-edits/plot_g190e_comparison.py) | [Per-frame metrics](../revisions/round2/analysis/manuscript-edits/G190E-six-replicate-event-metrics.csv) | [Figure](../revisions/round2/analysis/manuscript-edits/G190E-six-replicate-event-metrics.png) |
 
 ## Supplementary workbooks
 

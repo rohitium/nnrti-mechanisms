@@ -1,25 +1,6 @@
-# Reproducing the November 2026 revision
+# Reproducing the figures and tables
 
-The [final manuscript and Supporting Information](revisions/round2/) include one additional figure. Its [data, plot and script](revisions/round2/analysis/manuscript-edits/) accompany the manuscript.
-
-## Run the November workflow
-
-After activating the environment and installing the package, run:
-
-```bash
-./workflows/05_manuscript_artifacts.sh
-```
-
-This exports the submitted package, runs all 11 supported numerical rebuilds,
-collects all 22 submitted figures and tables under their final labels, and runs
-the tests. Start browsing at `paper/generated/paper/README.md`. The exact submitted
-files are in `main/` and `supplementary/`; numerical candidates are in `rebuilt/`.
-`paper/generated/reproduction.json` records input/output hashes and package versions.
-`paper/generated/validation/` contains the test log, JUnit report and success record.
-A nonzero command exit indicates a failed build or verification; inspect the log.
-Tests that need an external spreadsheet engine report a skip if none is configured.
-
-For exact export without rebuilding, use `python -m nnrti.cli.manuscript --check --export`.
+Use the [figure and table guide](paper/ARTIFACTS.md) to find the data and command for a specific result. The default workflow exports 22 figures and tables from the first submitted revision and runs 11 rebuild targets against derived data. The [accepted manuscript and Supporting Information](revisions/round2/) contain the final text and artwork. The [supplementary analysis directory](revisions/round2/analysis/) provides data and scripts for the structural checks added during review.
 
 ## Setup and first check
 
@@ -31,7 +12,7 @@ python -m nnrti.cli.manuscript --list
 ./workflows/05_manuscript_artifacts.sh
 ```
 
-`--check` verifies the November submission. `--export` extracts the exact 13 embedded figure images and their captions, exports the main tables as CSV, and copies all seven submitted SI workbooks into `paper/generated/`. This preserves final artwork even where figure composition was manual.
+`--check` checks the source documents against their recorded checksums. `--export` extracts the exact 13 embedded figure images and their captions, exports the main tables as CSV, and copies all seven submitted SI workbooks into `paper/generated/`. This preserves final artwork even where figure composition was manual.
 
 `--rebuild all` regenerates the supported analysis plots and Tables 2, S3 and S4 from derived data. Choose individual targets, for example:
 
@@ -40,7 +21,7 @@ python -m nnrti.cli.manuscript --rebuild heatmaps mechanisms protein table4
 python -m nnrti.cli.manuscript --rebuild dor-violins rt-violins
 ```
 
-See [paper/ARTIFACTS.md](paper/ARTIFACTS.md) for current numbering. Rebuilt files are candidates for review, not replacements for the submitted package. Fonts, plotting-library versions and manual composition can affect appearance. The build does not rerun MD or FEP, download missing data, or modify the submitted documents. Run from the repository root if invoking an individual legacy CLI directly.
+The workflow writes a figure and table index to `paper/generated/paper/README.md`, input and output hashes to `paper/generated/reproduction.json`, and test results to `paper/generated/validation/`. Rebuilt files are candidates for review, not replacements for the submitted package. Fonts, plotting-library versions and manual composition can affect appearance. The build does not rerun MD or FEP, download missing data, or modify the submitted documents. Run from the repository root if invoking an individual legacy CLI directly.
 
 ## Statistical provenance
 

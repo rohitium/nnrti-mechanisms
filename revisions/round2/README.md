@@ -1,34 +1,11 @@
-# JCIM second-round revisions
+# Manuscript and Supporting Information
 
-Working area for the revision requested on 9 December 2026 for manuscript
-ci-2026-030865.R1. The requested resubmission date is 23 December 2026.
+- [Accepted manuscript](Manuscript-Clean.docx)
+- [Supporting Information (PDF)](Supporting-Information-Clean.pdf)
+- Supplementary Tables [1](Supplementary-Table-1.xlsx), [2](Supplementary-Table-2.xlsx), [3](Supplementary-Table-3.xlsx), [4](Supplementary-Table-4.xlsx), [5](Supplementary-Table-5.xlsx), [6](Supplementary-Table-6.xlsx) and [7](Supplementary-Table-7.xlsx)
+- [Response to reviewers](Response-to-Reviewers.docx) and [marked manuscript](Manuscript-Marked.docx)
 
-Keep second-round analyses, drafts, and response materials here while work is
-in progress. The November submission in `../round1/` remains frozen.
-
-## Working submission files
-
-The current clean drafts are `Manuscript-Clean.docx` and `Supporting-Information-Clean.docx`. They include postal codes, numbered equations (1)–(15), Scheme 1, the local pose-recovery result, and Supplementary Section 10 / Figure 8 comparing all six G190E trajectories. `Response-to-Reviewers.docx` is the new second-round response in the prior response’s format. The SI cover page now lists Figure 8 and includes the postal code. The regenerated SI PDF matches the current clean SI document.
-
-`Manuscript-Marked.docx` is the current Word comparison. Its accepted text matches `Manuscript-Clean.docx` exactly; it contains tracked insertions and deletions and no comments. The seven supplementary workbooks and standalone TOC files remain unchanged copies.
-
-The first-round documents are preserved byte for byte under `../round1/`. Changes in this folder have not been uploaded to the ACS portal. `analysis/manuscript-edits/` contains the initial document-building scripts, the six-replicate figure and data, and validation notes. The submission documents include subsequent manual author edits; do not regenerate them with the initial builder.
-
-## Interpretation of the audits
-
-The loop connections are a shared modeling approximation across the panel.
-Their identification is not, by itself, evidence that the design is
-unacceptable, the scientific results are invalid, or simulations must be
-repeated. No comparable structural deterioration was observed in the other
-119 production trajectories. The FEP classifications also agree with measured
-susceptibility categories for 10 of 13 established phenotypes, supporting
-useful mutation-dependent binding information within the modeled ensemble.
-
-These observations support the manuscript's scoped, retrospective mechanistic
-interpretation. Quantitative fold-change agreement is limited, and the effect
-of alternative loop treatment has not been isolated. The documentation should
-describe the approximation precisely and keep that uncertainty separate from
-demonstrated errors. The cause of the isolated G190E apo event remains unknown.
+The [supplementary analyses](analysis/) examine trajectory stability and the treatment of unresolved segments in the starting structures. The document-building scripts in that directory predate the authors’ final edits.
 
 ## Cross-genotype disruption screen
 
