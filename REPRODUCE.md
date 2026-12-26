@@ -1,6 +1,8 @@
 # Reproducing the November 2026 revision
 
-## Reproduce the paper
+The [final manuscript and Supporting Information](revisions/round2/) include one additional figure. Its [data, plot and script](revisions/round2/analysis/manuscript-edits/) accompany the manuscript.
+
+## Run the November workflow
 
 After activating the environment and installing the package, run:
 
@@ -29,7 +31,7 @@ python -m nnrti.cli.manuscript --list
 ./workflows/05_manuscript_artifacts.sh
 ```
 
-`--check` verifies the frozen submission. `--export` extracts the exact 13 embedded figure images and their captions, exports the main tables as CSV, and copies all seven submitted SI workbooks into `paper/generated/`. This preserves final artwork even where figure composition was manual.
+`--check` verifies the November submission. `--export` extracts the exact 13 embedded figure images and their captions, exports the main tables as CSV, and copies all seven submitted SI workbooks into `paper/generated/`. This preserves final artwork even where figure composition was manual.
 
 `--rebuild all` regenerates the supported analysis plots and Tables 2, S3 and S4 from derived data. Choose individual targets, for example:
 
@@ -46,7 +48,7 @@ See [paper/ARTIFACTS.md](paper/ARTIFACTS.md) for current numbering. Rebuilt file
 - FEP: `results/analysis/fep_pmx/panel_ddg.csv`, with per-leg/per-replicate analysis beneath `legs/`. Recombining a subset of targets overwrites a subset panel: always supply the complete intended target list. Re-analysis with `--force` requires raw switching data.
 - MM/GBSA: `results/analysis/binding_energy/tables/ddg_full.csv`, WT referenced across three replicates. The manuscript protocol uses 100 snapshots per replicate over the final 75 ns, with 2,000 unrestrained minimization steps. `mutation_component_summary.csv` is not the authoritative current table.
 - Structural observables: `results/analysis/structural_metrics/tables/structural_metrics_per_replicate.csv` contains full-precision replicate means for both states. Frames are not independent replicates. Figure code and S4 share metric definitions and circular-angle handling.
-- `build_si_structural_tables` writes live Excel formulas for means, SEMs, t statistics, p values and confidence intervals. Open the generated workbook in Excel or recalculate with LibreOffice before using cached values in a viewer. `openpyxl` writes formulas but does not evaluate them. The frozen submitted workbook already contains recalculated caches.
+- `build_si_structural_tables` writes live Excel formulas for means, SEMs, t statistics, p values and confidence intervals. Open the generated workbook in Excel or recalculate with LibreOffice before using cached values in a viewer. `openpyxl` writes formulas but does not evaluate them. The submitted workbook already contains recalculated caches.
 - The S4 flag means **95% CI excludes zero**. Figure highlighting additionally applies the manuscript's minimum interpretable differences; these are distinct criteria.
 
 ## Recomputing from trajectories

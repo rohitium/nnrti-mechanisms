@@ -4,7 +4,9 @@
 
 Division of Infectious Diseases, School of Medicine, Stanford University
 
-[Current manuscript revision](revisions/round2/) · [November submission](revisions/round1/) · [Reproduce the results](REPRODUCE.md) · [Figures and tables](paper/ARTIFACTS.md) · [Repository guide](docs/REPOSITORY.md)
+Accepted for publication in the *Journal of Chemical Information and Modeling*. [DOI 10.1021/acs.jcim.6c03086](https://doi.org/10.1021/acs.jcim.6c03086)
+
+[Final manuscript and Supporting Information](revisions/round2/) · [Reproduce the results](REPRODUCE.md) · [Figures and tables](paper/ARTIFACTS.md) · [Repository guide](docs/REPOSITORY.md)
 
 ![Graphical abstract: molecular simulation of doravirine resistance in HIV-1 reverse transcriptase](paper/sources/TOC-Graphic.png)
 
@@ -20,7 +22,7 @@ Division of Infectious Diseases, School of Medicine, Stanford University
 
 ## Reproduce the paper
 
-The frozen reference is the JCIM revision submitted **10 November 2026** (ci-2026-030865). [REPRODUCE.md](REPRODUCE.md) covers setup, rebuilding, and simulation-data recovery. The [artifact map](paper/ARTIFACTS.md) connects each figure and table to its inputs and commands.
+The final manuscript is in `revisions/round2/`. The workflow below rebuilds the November package. The [Supplementary Figure 8 files](revisions/round2/analysis/manuscript-edits/) include the final plot, data and script. [REPRODUCE.md](REPRODUCE.md) covers setup, rebuilding, and simulation-data recovery. The [artifact map](paper/ARTIFACTS.md) connects each figure and table to its inputs and commands.
 
 ```bash
 conda env create -f environment.yml
@@ -30,7 +32,7 @@ python -m pip install --no-deps -e .
 ./workflows/05_manuscript_artifacts.sh
 ```
 
-Open `paper/generated/paper/README.md` for all 22 figures and tables under their final publication labels, including exact submitted versions and supported rebuilds. `paper/generated/reproduction.json` records hashes and environment versions; `paper/generated/validation/` holds test results.
+Open `paper/generated/paper/README.md` for all 22 figures and tables from the November package, including exact submitted versions and supported rebuilds. `paper/generated/reproduction.json` records hashes and environment versions; `paper/generated/validation/` holds test results.
 
 Exports and rebuilds go to ignored `paper/generated/`. The submitted Word, PDF and Excel files are protected by SHA-256 checksums and are never build destinations. Figure 1, Figure 2 and some SI tables include curated composition or experimental inputs; their exact submitted versions can be exported without recreating that manual work.
 
@@ -38,7 +40,8 @@ Exports and rebuilds go to ignored `paper/generated/`. The submitted Word, PDF a
 
 | Directory | Purpose |
 |---|---|
-| `revisions/round1/` | Frozen November submission: clean/marked manuscript, response, SI and seven workbooks |
+| `revisions/round2/` | Final manuscript, Supporting Information and revision analyses |
+| `revisions/round1/` | November revision |
 | `paper/` | Artifact registry and map, submission checksums, editable sources and the generated paper collection |
 | `src/nnrti/` | Scientific code and analysis CLIs |
 | `data/`, `manifests/` | Experimental inputs, structures, preparation inputs and run provenance |

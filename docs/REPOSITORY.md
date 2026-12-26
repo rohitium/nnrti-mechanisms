@@ -2,9 +2,8 @@
 
 ## Start here
 
-The root README gives setup and the one-command paper build. The submitted
-reference is `revisions/round1/`. Run `workflows/05_manuscript_artifacts.sh`
-and open `paper/generated/paper/README.md` to find every current figure and table.
+The root README gives setup and the one-command paper build. The final manuscript is in [revisions/round2/](../revisions/round2/). Run `workflows/05_manuscript_artifacts.sh`
+and open `paper/generated/paper/README.md` to find the November figures and tables.
 [ARTIFACTS.md](../paper/ARTIFACTS.md) explains inputs, methods and curated components;
 `paper/artifacts.json` supplies the publication labels used by the collection.
 
@@ -21,7 +20,8 @@ and open `paper/generated/paper/README.md` to find every current figure and tabl
 | `paper/sources/`, `paper/tables/` | Editable artwork and reference tables |
 | `paper/generated/paper/` | Recreated collection under final publication labels |
 | `paper/generated/validation/` | Recreated test logs and verification reports |
-| `revisions/round1/` | Frozen submitted documents and workbooks |
+| `revisions/round2/` | Final manuscript, Supporting Information and revision analyses |
+| `revisions/round1/` | November revision |
 | `docs/`, `ops/` | Methods and operational procedures |
 | `archive/` | Historical material and ignored local recovery copies |
 

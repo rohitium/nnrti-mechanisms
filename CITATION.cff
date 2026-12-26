@@ -26,3 +26,18 @@ keywords:
   - drug resistance
   - free energy perturbation
   - molecular dynamics
+preferred-citation:
+  type: article
+  title: Molecular Simulation of Doravirine Resistance in HIV-1 Reverse Transcriptase
+  journal: Journal of Chemical Information and Modeling
+  doi: 10.1021/acs.jcim.6c03086
+  authors:
+    - given-names: Rohit
+      family-names: Satija
+      affiliation: Division of Infectious Diseases, Stanford University School of Medicine
+    - given-names: Kaiming
+      family-names: Tao
+      affiliation: Division of Infectious Diseases, Stanford University School of Medicine
+    - given-names: Robert W.
+      family-names: Shafer
+      affiliation: Division of Infectious Diseases, Stanford University School of Medicine

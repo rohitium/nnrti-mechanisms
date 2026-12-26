@@ -1,8 +1,8 @@
 # Artifact map — submitted 10 November 2026
 
-The reference package is [revisions/round1/](../revisions/round1/). Current numbering is **6 main figures, 2 main tables, 7 supplementary figures, 7 supplementary tables**. Historical filenames below are retained to avoid breaking analysis paths.
+The [final manuscript](../revisions/round2/) also includes [Supplementary Figure 8](../revisions/round2/analysis/manuscript-edits/). This map covers [revisions/round1/](../revisions/round1/). The November package contains **6 main figures, 2 main tables, 7 supplementary figures, 7 supplementary tables**. Historical filenames below are retained to avoid breaking analysis paths.
 
-The machine-readable [artifact registry](artifacts.json) contains all 22 final labels.
+The machine-readable [artifact registry](artifacts.json) contains the 22 November labels.
 Run `../workflows/05_manuscript_artifacts.sh` from an activated environment (or the
 root-relative path `./workflows/05_manuscript_artifacts.sh` from the repository root).
 The resulting `generated/paper/README.md` links every submitted artifact and supported
